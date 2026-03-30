@@ -61,6 +61,10 @@ npx simctl-mcp --http --port 3000
 PORT=3000 npx simctl-mcp --http
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/ambar-simctl-mcp).
+
 ## Tools
 
 ## Device Management:
